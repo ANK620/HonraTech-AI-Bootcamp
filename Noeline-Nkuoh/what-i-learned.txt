@@ -1,0 +1,7 @@
+Name: Noeline Nkuoh
+
+What I learned:
+- Git basics
+- GitHub workflow
+- How to commit and push changes
+- How to create a pull request
